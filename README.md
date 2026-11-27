@@ -19,8 +19,8 @@ Open [http://localhost:4200](http://localhost:4200). Update profile, experience,
 ## Build and test
 
 ```powershell
-npm run build -- --configuration production --base-href=/my-awesome-website/
+npm run build -- --configuration production --base-href=/portfolio/
 npm test -- --watch=false --browsers=ChromeHeadless
 ```
 
-The production files are in `dist/portfolio/browser/`. The GitHub Pages workflow builds from `portfolio-site`.
+The production files are in `dist/portfolio/browser/`. The GitHub Pages workflow publishes the `portfolio-site` branch. [Live portfolio](https://pratiksha-inje.github.io/portfolio/)
