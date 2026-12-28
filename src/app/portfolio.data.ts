@@ -12,6 +12,7 @@ interface PortfolioProject {
 const projects: PortfolioProject[] = [
   { id: 'interviewhunt',
     title: 'InterviewHunt',
+    preview: { url: 'assets/interviewhunt-dashboard.png', alt: 'InterviewHunt dashboard with sample data showing a seven-day study streak and progress by technology' },
     category: 'Interview preparation · Full stack',
     description: 'An interview preparation workspace for finding study material, practising and tracking progress.',
     stack: ['Angular', 'TypeScript', 'ASP.NET Core 10', 'EF Core', 'SQL Server'],

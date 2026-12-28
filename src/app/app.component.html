@@ -51,11 +51,15 @@
         <div class="featured-grid">
           @for (project of data.projects.slice(0, 2); track project.id) {
             <article class="project-card">
-              @if (project.preview; as preview) {
+              @if (project.id === 'interviewhunt' && project.preview) {
+                <a class="project-preview screenshot" [href]="project.preview.url" target="_blank" rel="noopener" title="Open dashboard with sample data in a new tab" style="grid-template-rows: minmax(0, 1fr)">
+                  <img [src]="project.preview.url" [alt]="project.preview.alt" width="1440" height="955" decoding="async" style="width: auto; max-width: 100%; background: #111625">
+                </a>
+              } @else if (project.preview; as preview) {
                 <div class="project-preview screenshot">
                   <img [src]="preview.url" [alt]="preview.alt" width="1440" height="900" decoding="async">
                 </div>
-              } @else if (project.id === 'interviewhunt') { <div class="project-preview interview-preview" aria-hidden="true"><div class="interview-visual"><span>INTERVIEWHUNT</span><strong>Prepare with purpose.</strong><div><i>Search</i><i>Practice</i><i>Track</i></div></div></div> } @else {
+              } @else {
                 <div class="project-preview workflow">
                   <div class="workflow-card">
                     <p>Venue onboarding</p>
