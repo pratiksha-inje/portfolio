@@ -55,9 +55,9 @@
                 <a class="project-preview screenshot" [href]="project.preview.url" target="_blank" rel="noopener" title="Open dashboard with sample data in a new tab" style="grid-template-rows: minmax(0, 1fr)">
                   <img [src]="project.preview.url" [alt]="project.preview.alt" width="1440" height="955" decoding="async" style="width: auto; max-width: 100%; background: #111625">
                 </a>
-              } @else if (project.preview; as preview) {
+              } @else if (project.preview) {
                 <div class="project-preview screenshot">
-                  <img [src]="preview.url" [alt]="preview.alt" width="1440" height="900" decoding="async">
+                  <img [src]="project.preview.url" [alt]="project.preview.alt" width="1440" height="900" decoding="async">
                 </div>
               } @else {
                 <div class="project-preview workflow">
