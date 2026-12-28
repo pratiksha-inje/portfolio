@@ -10,7 +10,19 @@ interface PortfolioProject {
 }
 
 const projects: PortfolioProject[] = [
-  {
+  { id: 'interviewhunt',
+    title: 'InterviewHunt',
+    category: 'Interview preparation · Full stack',
+    description: 'An interview preparation workspace for finding study material, practising and tracking progress.',
+    stack: ['Angular', 'TypeScript', 'ASP.NET Core 10', 'EF Core', 'SQL Server'],
+    sourceUrl: 'https://github.com/pratiksha-inje/interviewhunt',
+    caseStudy: [
+    { title: 'Study library', text: 'Search study material, revisit past searches, save bookmarks and export selected items as PDF.' },
+    { title: 'Practice', text: 'Timed mock interviews include written responses and self-assessment; a coding playground runs on the local development server.' },
+    { title: 'Progress', text: 'Daily goals, streaks and technology-level progress help organise preparation.' }
+    ]
+    },
+    {
     id: 'urbanmart',
     title: 'UrbanMart',
     category: 'Personal project · Commerce and accounting',
@@ -20,7 +32,7 @@ const projects: PortfolioProject[] = [
       url: 'assets/urbanmart-catalog.png',
       alt: 'UrbanMart catalog with category filters and three sample products'
     },
-    sourceUrl: 'https://github.com/pratiksha-inje/my-awesome-website/tree/master',
+    sourceUrl: 'https://github.com/pratiksha-inje/urbanmart',
     caseStudy: [
       { title: 'Commerce and identity', text: 'Built an Angular storefront, cart, and order history. The .NET API issues JWTs after email OTP verification. Checkout calculates totals from stored prices and verifies Razorpay signatures, captured amounts, and currency.' },
       { title: 'B2B credit and retries', text: 'Added company-specific prices, pack quantities, payment terms, and credit limits. A SQL transaction locks the organization before checking exposure. It records the order, invoice, inventory movements, and journal together. Retried requests reuse the existing order.' },

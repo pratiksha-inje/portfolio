@@ -9,7 +9,7 @@
         <a href="#experience" (click)="closeMenu()">Experience</a>
         <a href="#skills" (click)="closeMenu()">Skills</a>
         <a href="#contact" (click)="closeMenu()">Contact</a>
-        <button class="theme-button" type="button" (click)="toggleTheme()" [attr.aria-pressed]="!isLight">Dark mode</button>
+        <button class="theme-button" type="button" (click)="toggleTheme()" [attr.aria-pressed]="!isLight">{{ isLight ? 'Dark mode' : 'Light mode' }}</button>
       </div>
     </nav>
   </header>
@@ -55,7 +55,7 @@
                 <div class="project-preview screenshot">
                   <img [src]="preview.url" [alt]="preview.alt" width="1440" height="900" decoding="async">
                 </div>
-              } @else {
+              } @else if (project.id === 'interviewhunt') { <div class="project-preview interview-preview" aria-hidden="true"><div class="interview-visual"><span>INTERVIEWHUNT</span><strong>Prepare with purpose.</strong><div><i>Search</i><i>Practice</i><i>Track</i></div></div></div> } @else {
                 <div class="project-preview workflow">
                   <div class="workflow-card">
                     <p>Venue onboarding</p>
