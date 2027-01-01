@@ -254,3 +254,5 @@ body { background-image: radial-gradient(circle at 8% 0%, color-mix(in srgb, var
 .hero-mark::before, .hero-mark::after { position: absolute; color: var(--highlight); font: 400 18px/1 sans-serif; letter-spacing: .3em; opacity: .7; pointer-events: none; }
 .hero-mark::before { content: '✦ · ✧'; top: 14%; left: 9%; }
 .hero-mark::after { content: '✧ · ✦'; right: 8%; bottom: 14%; }
+.hero-photo { display: block; width: min(230px, 65vw); aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: 20px; margin: 22px; }
+.contact-photo { display: block; width: 150px; height: 150px; object-fit: cover; object-position: center top; border-radius: 50%; border: 3px solid var(--accent); margin-block: 18px; }
