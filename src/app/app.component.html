@@ -17,13 +17,13 @@
   <main id="main-content" tabindex="-1">
     <section id="home" class="hero container">
       <div class="hero-copy">
-        <p class="eyebrow">{{ data.profile.location }}</p>
+        <p class="eyebrow">2+ years of experience &middot; {{ data.profile.location }}</p>
         <h1>{{ data.profile.name }}</h1>
         <p class="hero-role">{{ data.profile.role }} <span>·</span> Angular &amp; .NET</p>
         <p class="hero-description">{{ data.profile.description }}</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my work</a>
-          <a class="button button-quiet" [href]="data.profile.resumeUrl" download>Download résumé</a>
+          <a class="button button-quiet" [href]="data.profile.resumeUrl" download>Download Resume</a>
         </div>
         <div class="profile-links" aria-label="Professional profiles">
           <a [href]="data.profile.githubUrl">GitHub</a>

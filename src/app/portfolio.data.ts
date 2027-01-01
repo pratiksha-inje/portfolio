@@ -43,14 +43,14 @@ const projects: PortfolioProject[] = [
   },
   {
     id: 'bitmart',
-    title: 'BITMart',
-    category: 'Team project · Venue onboarding',
-    description: 'A guided venue setup workflow with reusable forms, live status updates, and an Android APK built with Capacitor.',
+    title: 'BITMart Order Management',
+    category: 'Team project · B2B operations',
+    description: 'I built an Android APK with Capacitor and integrated a weighing machine and a printer into the order management app.',
     stack: ['Angular 21', 'Reactive Forms', 'REST APIs', 'SignalR', 'Capacitor'],
     caseStudy: [
       { title: 'Workflow', text: 'Venue onboarding collects contact, banking, tax, and legal information across several steps.' },
       { title: 'My contribution', text: 'Developed multi-step Angular Reactive Forms, reusable components, and dynamic validation across the onboarding modules. Integrated REST APIs for venue data and used SignalR to refresh venue status in real time.' },
-      { title: 'Android delivery', text: 'Wrapped the Angular app with Capacitor and built an Android APK.' }
+      { title: 'Android delivery', text: 'I packaged the Angular app as an Android APK using Capacitor, connected a third-party weighing machine and added printing support.' }
     ]
   },
   {
@@ -90,7 +90,7 @@ export const portfolioData = {
     name: 'Pratiksha Inje',
     role: 'Full Stack Developer',
     location: 'Hyderabad, India',
-    description: 'I build business applications with Angular, ASP.NET Core, and SQL Server, from onboarding and financial workflows to real-time updates and Android delivery.',
+    description: 'I build B2B applications with Angular, ASP.NET Core and SQL Server. I work on order management, venue onboarding and real-time updates. I’m open to remote roles or relocation to Pune or Mumbai.',
     email: 'pratikshainje59@gmail.com',
     resumeUrl: 'assets/Pratiksha_Inje_Full_Stack_Developer_DotNet_Angular.pdf',
     githubUrl: 'https://github.com/pratiksha-inje',
@@ -107,14 +107,15 @@ export const portfolioData = {
       company: 'OTOBIT Private Limited', location: 'Hyderabad', dates: 'May 2026 – Present',
       contributions: [
         'Build reusable Angular 21 components and dynamic Reactive Forms, using Signals and RxJS for state.',
-        'Integrate ASP.NET Core APIs and implement live status updates with SignalR.'
+        'Integrate ASP.NET Core APIs and implement live status updates with SignalR.',
+        'Built the BITMart Order Management Android APK with Capacitor and integrated a weighing machine and a printer.'
       ]
     },
     {
       company: 'Techsum Technology', location: 'Pune', dates: 'August 2024 – April 2026',
       contributions: [
         'Developed REST APIs and business logic with ASP.NET Core, EF Core, and LINQ. Implemented JWT authentication and role-based access.',
-        'Improved database performance by 62% by optimizing SQL queries, stored procedures, joins, and indexes.'
+        'Optimized SQL Server queries and stored procedures by revising joins and indexes.'
       ]
     }
   ],
